@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>pes2006.webp</file>
+        <file>UEFA_sound.wav</file>
+        <file>Let_Her_Go.wav</file>
+        <file>Let_Her_Go.webp</file>
+    </qresource>
+</RCC>
