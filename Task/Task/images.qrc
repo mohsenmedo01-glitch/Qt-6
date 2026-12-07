@@ -1,0 +1,24 @@
+<RCC>
+    <qresource prefix="/">
+        <file>f.jpeg</file>
+        <file>leeds.jpeg</file>
+        <file>UEFA_sound.wav</file>
+        <file>cup.webp</file>
+        <file>pes2006.webp</file>
+        <file>pes2010.webp</file>
+        <file>pes2017.webp</file>
+        <file>fifa2022.jpeg</file>
+        <file>fifa2026.jpeg</file>
+        <file>pes2008.jpeg</file>
+        <file>pes2010.jpeg</file>
+        <file>pes2015.jpeg</file>
+        <file>pes2017.jpeg</file>
+        <file>pes2019.jpeg</file>
+        <file>pes2021.jpeg</file>
+        <file>PES6.jpg</file>
+        <file>pes2013.jpeg</file>
+        <file>bayern.webp</file>
+        <file>mpape.webp</file>
+        <file>walk.webp</file>
+    </qresource>
+</RCC>
